@@ -43,4 +43,7 @@ We're done setting up Firebase! Now, we just need to setup TransSocial.
 - Once you do that, copy the values of "apiKey", "authDomain", "databaseURL", "projectId", "storageBucket", "messagingSenderId", "appId", and optionally "measurementId" if you enabled it.
 - Replace those values in the code <br/>
 ![image](https://github.com/user-attachments/assets/a9dabbe1-58c0-4b9a-90b7-356097e1e3be)
-- If you don't have a live server extension, we recommend getting Live Server for VS Code: https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer.
+- If you don't have a live server extension, we recommend getting Live Server for VS Code: https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer (we almost recommend learning how to remove .html from the URL for proper functionality).
+- Run your server <br/>
+![image](https://github.com/user-attachments/assets/404f9151-6a8d-4bce-9980-2c9591a683f3)
+- You're done! Have fun :)
