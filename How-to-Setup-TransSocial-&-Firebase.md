@@ -1,2 +1,0 @@
-This needs updated.
-## Starting October 30, 2024, Firebase requires the Blaze plan for Storage, which we rely on heavily. In order to contribute, please get the Blaze plan (use for just contributing should always stay under the free-to-use limits).
